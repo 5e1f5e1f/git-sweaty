@@ -16703,6 +16703,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21123193070",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 9,
+      "name": "\u00daltimo long",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21151553285",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30855,6 +30864,15 @@
           "distance": 16026.0,
           "elevation_gain": 28.0,
           "moving_time": 4863.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21151553285"
+          ],
+          "count": 1,
+          "distance": 21735.9,
+          "elevation_gain": 62.0,
+          "moving_time": 6007.0
         }
       },
       "TrailRun": {
@@ -31605,7 +31623,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:05:19.509025+00:00",
+  "generated_at": "2026-11-28T21:57:44.616698+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/2320930",
   "repo": "5e1f5e1f/git-sweaty",
