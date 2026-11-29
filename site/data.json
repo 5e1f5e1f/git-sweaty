@@ -16712,6 +16712,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21151553285",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 15,
+      "name": "Calentamiento",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21167697197",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 17,
+      "name": "\u0414\u043d\u0435\u0432\u043d\u043e\u0439 \u0437\u0430\u0431\u0435\u0433",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21168595172",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -29608,6 +29626,15 @@
           "distance": 12546.0,
           "elevation_gain": 10.0,
           "moving_time": 2087.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21167697197"
+          ],
+          "count": 1,
+          "distance": 14029.0,
+          "elevation_gain": 34.0,
+          "moving_time": 2356.0
         }
       },
       "Run": {
@@ -30873,6 +30900,15 @@
           "distance": 21735.9,
           "elevation_gain": 62.0,
           "moving_time": 6007.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21168595172"
+          ],
+          "count": 1,
+          "distance": 519.3,
+          "elevation_gain": 2.0,
+          "moving_time": 177.0
         }
       },
       "TrailRun": {
@@ -31623,7 +31659,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:57:44.616698+00:00",
+  "generated_at": "2026-11-29T21:59:00.893095+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/2320930",
   "repo": "5e1f5e1f/git-sweaty",

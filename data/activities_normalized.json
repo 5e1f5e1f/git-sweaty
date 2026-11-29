@@ -24139,5 +24139,31 @@
     "start_date_local": "2026-11-28T09:26:05Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 14029.0,
+    "elevation_gain": 34.0,
+    "id": "21167697197",
+    "moving_time": 2356.0,
+    "name": "Calentamiento",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-29T15:50:18Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 519.3,
+    "elevation_gain": 2.0,
+    "id": "21168595172",
+    "moving_time": 177.0,
+    "name": "\u0414\u043d\u0435\u0432\u043d\u043e\u0439 \u0437\u0430\u0431\u0435\u0433",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T17:15:07Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
