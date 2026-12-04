@@ -16748,6 +16748,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21206652744",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 17,
+      "name": "10k suave",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21216509505",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -30945,6 +30954,15 @@
           "distance": 10021.5,
           "elevation_gain": 8.0,
           "moving_time": 2931.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21216509505"
+          ],
+          "count": 1,
+          "distance": 10018.0,
+          "elevation_gain": 6.3,
+          "moving_time": 2968.0
         }
       },
       "TrailRun": {
@@ -31695,7 +31713,7 @@
       }
     }
   },
-  "generated_at": "2026-12-03T16:58:23.661030+00:00",
+  "generated_at": "2026-12-04T22:15:52.002599+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/2320930",
   "repo": "5e1f5e1f/git-sweaty",
