@@ -24204,5 +24204,18 @@
     "start_date_local": "2026-12-03T17:26:55Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 5052.0,
+    "elevation_gain": 10.0,
+    "id": "21235805043",
+    "moving_time": 1612.0,
+    "name": "Activaci\u00f3n pre-Marathon de Valencia",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-05T11:17:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
