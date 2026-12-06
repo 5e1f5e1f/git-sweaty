@@ -24217,5 +24217,18 @@
     "start_date_local": "2026-12-05T11:17:35Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 42511.7,
+    "elevation_gain": 48.0,
+    "id": "21248257914",
+    "moving_time": 11175.0,
+    "name": "Marat\u00f3n Valencia 2026",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T08:35:24Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
