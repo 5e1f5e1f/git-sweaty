@@ -24230,5 +24230,18 @@
     "start_date_local": "2026-12-06T08:35:24Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-12",
+    "distance": 37859.0,
+    "elevation_gain": 76.0,
+    "id": "21317716531",
+    "moving_time": 6495.0,
+    "name": "Volvemos al tema",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-12T08:47:39Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
