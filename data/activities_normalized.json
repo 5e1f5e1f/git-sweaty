@@ -24243,5 +24243,18 @@
     "start_date_local": "2026-12-12T08:47:39Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 10106.0,
+    "elevation_gain": 2.0,
+    "id": "21328174427",
+    "moving_time": 3270.0,
+    "name": "z2 sin forzar",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-13T09:01:15Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
