@@ -24269,5 +24269,18 @@
     "start_date_local": "2026-12-16T17:39:47Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 7031.0,
+    "elevation_gain": 18.0,
+    "id": "21396038892",
+    "moving_time": 2320.0,
+    "name": "Connect run / activaci\u00f3n pre-J\u00e9rica",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T09:04:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
