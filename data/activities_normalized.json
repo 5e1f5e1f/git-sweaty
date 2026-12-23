@@ -24295,5 +24295,18 @@
     "start_date_local": "2026-12-20T09:30:14Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 14639.2,
+    "elevation_gain": 576.0,
+    "id": "21446504300",
+    "moving_time": 6181.0,
+    "name": "Carrera de monta\u00f1a por la tarde",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-23T17:42:01Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
