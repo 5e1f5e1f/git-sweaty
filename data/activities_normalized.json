@@ -24308,5 +24308,18 @@
     "start_date_local": "2026-12-23T17:42:01Z",
     "type": "TrailRun",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 14118.0,
+    "elevation_gain": 17.0,
+    "id": "21466015395",
+    "moving_time": 2436.0,
+    "name": "Bicicleta al anochecer",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-25T18:29:23Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
