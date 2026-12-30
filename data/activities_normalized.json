@@ -24347,5 +24347,31 @@
     "start_date_local": "2026-12-28T18:35:13Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 27009.4,
+    "elevation_gain": 1236.0,
+    "id": "21520651381",
+    "moving_time": 13528.0,
+    "name": "6 picos navide\u00f1os",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-30T08:51:28Z",
+    "type": "TrailRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 5289.0,
+    "elevation_gain": 9.0,
+    "id": "21526174656",
+    "moving_time": 1870.0,
+    "name": "San Silvestre 2026",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T20:05:31Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

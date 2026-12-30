@@ -16856,6 +16856,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21501143965",
       "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 8,
+      "name": "6 picos navide\u00f1os",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21520651381",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 20,
+      "name": "San Silvestre 2026",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21526174656",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -31125,6 +31143,15 @@
           "distance": 11047.5,
           "elevation_gain": 19.0,
           "moving_time": 3556.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21526174656"
+          ],
+          "count": 1,
+          "distance": 5289.0,
+          "elevation_gain": 9.0,
+          "moving_time": 1870.0
         }
       },
       "TrailRun": {
@@ -31907,11 +31934,20 @@
           "distance": 16594.9,
           "elevation_gain": 875.0,
           "moving_time": 9019.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21520651381"
+          ],
+          "count": 1,
+          "distance": 27009.4,
+          "elevation_gain": 1236.0,
+          "moving_time": 13528.0
         }
       }
     }
   },
-  "generated_at": "2026-12-29T21:40:23.684497+00:00",
+  "generated_at": "2026-12-30T23:46:16.244483+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/2320930",
   "repo": "5e1f5e1f/git-sweaty",
