@@ -24373,5 +24373,31 @@
     "start_date_local": "2026-12-30T20:05:31Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 12218.0,
+    "elevation_gain": 12.0,
+    "id": "21533219136",
+    "moving_time": 4119.0,
+    "name": "\u00daltimos kil\u00f3metros del a\u00f1o",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T11:15:47Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 113.3,
+    "elevation_gain": 0.0,
+    "id": "21533498012",
+    "moving_time": 68.0,
+    "name": "Carrera por la tarde",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-31T13:21:26Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
