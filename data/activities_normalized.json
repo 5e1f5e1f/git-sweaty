@@ -24399,5 +24399,18 @@
     "start_date_local": "2026-12-31T13:21:26Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 7069.0,
+    "elevation_gain": 11.0,
+    "id": "21545578136",
+    "moving_time": 2020.0,
+    "name": "Primeros kil\u00f3metros del a\u00f1o",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2027-01-01T15:07:46Z",
+    "type": "Run",
+    "year": 2027
   }
 ]

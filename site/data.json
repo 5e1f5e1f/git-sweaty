@@ -16892,6 +16892,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21533498012",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 15,
+      "name": "Primeros kil\u00f3metros del a\u00f1o",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21545578136",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -31973,9 +31982,22 @@
           "moving_time": 13528.0
         }
       }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "21545578136"
+          ],
+          "count": 1,
+          "distance": 7069.0,
+          "elevation_gain": 11.0,
+          "moving_time": 2020.0
+        }
+      }
     }
   },
-  "generated_at": "2026-12-31T21:08:43.685571+00:00",
+  "generated_at": "2027-01-01T21:31:44.446522+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/2320930",
   "repo": "5e1f5e1f/git-sweaty",
@@ -32049,6 +32071,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
